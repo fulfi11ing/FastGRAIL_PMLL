@@ -5,7 +5,7 @@
 This repository contains the accompanying code for the paper "FastGRAIL: Anchor-Graph-based Fast Adaptive Partial Multi-Label Learning with Label Correlations", which is used to reproduce the [core method/experimental results, e.g., performance verification of FastGRAIL algorithm, analysis results of emotion dataset] presented in the paper.
 
 ## Environment Requirements
-- MATLAB R2021b or later (Other compatible versions: R2019a-R2023a)
+- MATLAB R2021b or later
 
 ## Quick Reproduction
 1. Clone/Download the entire repository to your local machine;
