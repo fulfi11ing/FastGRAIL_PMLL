@@ -1,4 +1,4 @@
-# [Paper Title/Project Name]
+# Code for FastGRAIL
 *(Submitted to Pattern Recognition, Review Version)*
 
 ## Project Overview
